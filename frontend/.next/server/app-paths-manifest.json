@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/citizen/page": "app/citizen/page.js",
+  "/about/page": "app/about/page.js",
+  "/issues/[id]/page": "app/issues/[id]/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/government/page": "app/government/page.js",
+  "/explore/page": "app/explore/page.js",
+  "/citizen/report/page": "app/citizen/report/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/page": "app/page.js",
+  "/sdg/page": "app/sdg/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/terms/page": "app/terms/page.js",
+  "/observatory/page": "app/observatory/page.js"
+}

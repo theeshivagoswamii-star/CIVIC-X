@@ -1,0 +1,117 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/app/_not-found/page-cd5c3c25a7ec6c00.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/css/3f2ad28559eda9f0.css",
+      "static/chunks/333-c48899e7663e7bcf.js",
+      "static/chunks/app/layout-2fae3e88bcfd0b8d.js"
+    ],
+    "/citizen/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/333-c48899e7663e7bcf.js",
+      "static/chunks/app/citizen/page-e2aebbf7b3c31699.js"
+    ],
+    "/about/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/app/about/page-f18b2dceb00d1e2b.js"
+    ],
+    "/issues/[id]/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/app/issues/[id]/page-f89816e4e114f830.js"
+    ],
+    "/admin/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/333-c48899e7663e7bcf.js",
+      "static/chunks/app/admin/page-100b59e558b217b6.js"
+    ],
+    "/government/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/333-c48899e7663e7bcf.js",
+      "static/chunks/app/government/page-2996b56e4230efef.js"
+    ],
+    "/explore/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/333-c48899e7663e7bcf.js",
+      "static/chunks/app/explore/page-36df3dbfd3f56d7b.js"
+    ],
+    "/citizen/report/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/333-c48899e7663e7bcf.js",
+      "static/chunks/app/citizen/report/page-17c44d22a09f7a3d.js"
+    ],
+    "/privacy/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/app/privacy/page-7e115e849ed36efe.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/333-c48899e7663e7bcf.js",
+      "static/chunks/app/page-baae5d2da20c6cc8.js"
+    ],
+    "/sdg/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/app/sdg/page-8a3b0a030650f4d6.js"
+    ],
+    "/(auth)/login/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/app/(auth)/login/page-ad00f575602e4b27.js"
+    ],
+    "/terms/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/app/terms/page-4764c7525ec222d7.js"
+    ],
+    "/observatory/page": [
+      "static/chunks/webpack-87918097f7c92cf1.js",
+      "static/chunks/4bd1b696-3bebce76295da032.js",
+      "static/chunks/517-3675a92fb8d34b5b.js",
+      "static/chunks/main-app-a8d8d0009641b91d.js",
+      "static/chunks/app/observatory/page-8d71ad1e5587df31.js"
+    ]
+  }
+}
